@@ -1,18 +1,24 @@
-<h1 align="center">Hi 👋, I'm Sakib Hasan </h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<!--- banner --->
+<img src="./banner/github_Banner.jpg" alt="Hello world">
 
-- 👋 Hi, I’m @sakibhasan077
+<br/>
+<!--- title --->
+<div id="user-content-toc">
+  <ul align="center">
+    <summary><h1 style="display: inline-block">Hi 👋, I'm Sakib Hasan</h1></summary>
+    <!--- typo --->
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=500&lines=Learning+React;Junior+Frontend+Developer;JavaScript+%26+TypeScript+Enthusiast;Interested+in+Full-Stack+Development" alt="Typing SVG" /></a>
+  </ul>
+</div>
 
+<br/>
+
+<!-- about -->
 - 🔭 I’m currently working on **building projects with React.js, JavaScript, and TypeScript.**
-
 - 🌱 I’m currently learning **React.js, TypeScript, and modern frontend development.**
-
 - 👯 I’m looking to collaborate on **beginner-friendly frontend and open-source projects.**
-
 - 🤝 I’m looking for help with **improving my React and TypeScript skills.**
-
 - 💬 Ask me about **JavaScript, TypeScript, React, HTML, CSS, and Git/GitHub.**
-
 - 📫 How to reach me **sakibhasanmd077@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
