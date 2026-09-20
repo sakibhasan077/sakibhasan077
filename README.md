@@ -7,7 +7,7 @@
   <ul align="center">
     <summary><h1 style="display: inline-block">Hi 👋, I'm Sakib Hasan</h1></summary>
     <!--- typo --->
-    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=500&lines=Learning+React;Junior+Frontend+Developer;JavaScript+%26+TypeScript+Enthusiast;Interested+in+Full-Stack+Development" alt="Typing SVG" /></a>
+    <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&pause=1000&color=2B90FF&center=true&vCenter=true&width=500&lines=Learning+Next.js;Junior+Frontend+Developer;JavaScript+%26+TypeScript+Enthusiast;Interested+in+Full-Stack+Development" alt="Typing SVG" /></a>
   </ul>
 </div>
 
