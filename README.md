@@ -30,7 +30,7 @@ Hi, I'm **Sakib Hasan**, a passionate learner on my journey to becoming a **Full
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://fb.com/sakibhasan077" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="sakibhasan077" height="30" width="40" /></a>
-<a href="https://discord.gg/sakibhasan077" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="sakibhasan077" height="30" width="40" /></a>
+<a href="https://discord.com/users/1517404827343388828" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="sakibhasan077" height="30" width="40" /></a>
 </p>
 <br/>
 
