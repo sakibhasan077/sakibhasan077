@@ -1,5 +1,5 @@
 <!--- banner --->
-<img src="./banner/github_Banner.jpg" alt="Hello world">
+<img src="./banner/github_Banner-1.png" alt="Hello world">
 
 <br/>
 <!--- title --->
